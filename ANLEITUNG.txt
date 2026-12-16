@@ -1,0 +1,11 @@
+DIE LETZTE VORSTELLUNG – Nur für die Spielleitung
+
+1. ZIP entpacken. index.html im Browser öffnen. Die Seite läuft lokal ohne Installation.
+2. Die Datei echo.mp3 ist noch nicht enthalten. Lege deine fertige Tonaufnahme unter genau diesem Namen neben index.html. Bis dahin kann das Terminal ohne Audio getestet werden.
+3. Test: „Akte 002 gefunden“ anklicken; 4811 eingeben; SPICE eingeben. Danach erscheint die Freigabe für Akte 004. Mit dem Reset-Knopf unten zurücksetzen.
+4. finale.html separat öffnen. Riechen und Schmecken auswählen: 7294 erscheint.
+5. Für den QR-Code: Alle Webdateien inklusive echo.mp3 gemeinsam veröffentlichen, z.B. über GitHub Pages (öffentlich; keine persönlichen Daten hochladen). Alternativ auf einem lokalen Webserver im selben WLAN bereitstellen, sofern das Handy Zugriff hat. Erst nach erfolgreichem Handytest den QR-Code mit der tatsächlichen URL zu finale.html erzeugen. Ein lokaler Dateipfad file:///... funktioniert nicht auf einem anderen Gerät.
+6. Die Webseite speichert den Fortschritt im Browser, sofern localStorage verfügbar ist. Die Finalseite ist separat und enthält keinen direkten Link vom Terminal. Die Freigaben sind Spielmechanik, keine echte Zugriffssicherheit. Die Lösungen stehen im Quellcode.
+
+Lösung des Audiorätsels: UNTER DEM TISCH. Dort liegen Akte 002 und Bilder.
+Akte 002: 4811. Akte 003: SPICE. Finale: Riechen und Schmecken. Schloss: 7294.
